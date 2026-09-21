@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "b7bd30621131a4459e840940",
+  "owner": "unhhgtjt",
+  "repo": "page-425075975c801c49c07044bd",
+  "title": "奇异のtravel",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "425075975c801c49c07044bd",
+      "a": "奇异のtravel",
+      "b": "2027最新官网",
+      "entity": "奇异のtravel",
+      "brand": "奇异のtravel",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a08aab302b1aa2fbb611ab912f92ef212b33c933f3bb6c98b982c3eba77a19f7",
+      "content": {
+        "primary_entity": "奇异のtravel",
+        "keyword1": "奇异のtravel",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，按文档导入订阅即可。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐，下载客户端，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始你的加速体验",
+          "AI_DESCRIPTION": "，专注为跨境访问、流媒体解锁和低延迟游戏提供网络加速服务。基础版每月 100GB 流量、支持 3 台设备，适合日常轻量使用；旗舰版每月 300GB 流量、支持 5 台设备，配备 IPLC 专线优化，兼顾流媒体与游戏；团队版每月 1000GB 流量、支持 20 台设备，提供 VIP 专属高带宽节点与企业定制路由。三个版本均支持年付优惠，可按需选择。",
+          "AI_FEATURES_INTRO": "从流量规模、设备数量到线路质量，帮你快速判断适合的版本。",
+          "AI_FEATURES_TITLE": "为什么选择奇异のtravel",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别仅需 ¥150、¥350、¥850，按月或按年灵活切换。",
+          "AI_FEATURE_TITLE_1": "三档套餐清晰对比",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，覆盖手机、平板、电脑等多端同时在线。",
+          "AI_FEATURE_TITLE_2": "设备数量按需匹配",
+          "AI_FEATURE_TEXT_3": "旗舰版搭载 IPLC 专线优化，团队版提供 VIP 高带宽节点，适合对延迟和稳定性要求更高的场景。",
+          "AI_FEATURE_TITLE_3": "线路质量逐级提升",
+          "AI_GUIDE_INTRO": "选套餐、核对设备适配、按客户端文档配置订阅三步完成。",
+          "AI_GUIDE_TITLE": "使用流程",
+          "AI_HERO_INTRO": "奇异のtravel 为跨境办公、流媒体观看与游戏加速提供多档订阅方案，覆盖不同流量与设备需求，配置流程简洁。",
+          "AI_HERO_SUBTITLE": "跨境加速，按需选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖轻量到团队",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线优化",
+          "AI_HIGHLIGHT_3": "年付更省，最高省两个月",
+          "AI_PLANS_INTRO": "基础版适合个人日常，旗舰版兼顾流媒体与游戏，团队版面向多设备协作场景。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量与在线设备数量，在基础版、旗舰版、团队版中挑选合适的一档。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_2": "确认操作系统与客户端类型，核对套餐支持的设备数量是否满足需要。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "依照所选客户端的配置文档导入订阅信息，完成后即可连接使用。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "奇异のtravel 海外加速",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB，支持 3 台设备；旗舰版每月 300GB，支持 5 台设备，含 IPLC 专线与流媒体解锁；团队版每月 1000GB，支持 20 台设备，适合小队或工作室。",
+          "AI_FAQ_ANSWER_2": "可以。按年付约等于十个月价格，基础版每年 150 元，旗舰版每年 350 元，团队版每年 850 元，长期用更划算。",
+          "AI_FAQ_ANSWER_3": "常见客户端包括 Clash、V2Ray、Shadowrocket、Surge 等，具体以设备系统与客户端文档为准，导入订阅链接后按教程完成配置。",
+          "AI_FAQ_ANSWER_4": "基础版适合单人手机与电脑；旗舰版适合多设备与流媒体、游戏；团队版面向 20 台设备以内的小团队，支持定制路由。",
+          "AI_FAQ_ANSWER_5": "订阅链接导入后自动更新节点，客户端会定期同步线路变更，无需手动逐个替换，保持订阅地址有效即可。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐在流量和设备数上如何区分？",
+          "AI_FAQ_QUESTION_2": "按年付与按月付价格差多少？",
+          "AI_FAQ_QUESTION_3": "支持哪些客户端？",
+          "AI_FAQ_QUESTION_4": "哪档套餐适合多设备使用？",
+          "AI_FAQ_QUESTION_5": "订阅配置后节点会自动更新吗？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "dpxaa.cn",
+    "host": "dpxaa.cn"
+  },
+  "file_hashes": {
+    "index.html": "097adf9a7222816263a919893e73a310b03486e842e920e8375bdde78fec2f14",
+    "sitemap.xml": "4b11f6178e83a4c1666bed3095f88a65c505fded80fb5c11ce7d00da2a4be157",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "e7756ea7fbb10fa12ef3465a179bc8b60d2c10569169c3b270a0c0f52852b112",
+    "robots.txt": "7b81cb443aaabc2c41b9e6318ac5bcdeab732f5d30a4b4d18b0ebef5fc3c5b6d",
+    "7b56e30ee9449bf5d30fca345fd17d25.txt": "64a03a0f89187888938e9b8fa8fcbd9eda3f6afa548cd31228562bb26414aaa4"
+  },
+  "revision": "7f64f575d4fd26c43f803cbc6f69a4135b4a4c661c9d4138a513f7d60e4d6e39"
+}
